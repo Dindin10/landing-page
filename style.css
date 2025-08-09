@@ -160,7 +160,12 @@ li {
     border-color: #f9faf8;
 }
 
-
+.footer {
+    background-color: #1f2937;
+    color: #f9faf8;
+    padding: 50px;
+    text-align: center;
+}
 
 
 
